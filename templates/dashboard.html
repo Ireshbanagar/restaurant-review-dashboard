@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Review Dashboard</title>
+    
+    <!-- Glassmorphism CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/glassmorphism.css') }}">
+    
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom Charts JS -->
+    <script src="{{ url_for('static', filename='js/charts.js') }}" defer></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h1 class="dashboard-title">Restaurant Review Dashboard</h1>
+            <p class="dashboard-subtitle">Analytics and insights from restaurant reviews</p>
+        </header>
+
+        <!-- Overall Metrics -->
+        <section class="glass-card">
+            <div class="metrics-grid" id="metricsGrid">
+                <div class="metric-card">
+                    <div class="metric-value" id="totalRestaurants">-</div>
+                    <div class="metric-label">Total Restaurants</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="averageRating">-</div>
+                    <div class="metric-label">Average Rating</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="totalReviews">-</div>
+                    <div class="metric-label">Total Reviews</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value" id="positivePercentage">-</div>
+                    <div class="metric-label">Positive Sentiment</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-grid">
+            <!-- Sentiment Distribution Chart -->
+            <div class="chart-container">
+                <h3 class=>
+</html>t>
+</body   </scrip      });
+ 
+  Dashboard();       new  {
+     , function()tentLoaded'Con'DOMer(entListenaddEvdocument.d
+        M is loadeard when DOze dashboali // Initi
+               }
+         }
+     }
+             );
+ rorDivChild(erpend.ap metricsGrid              ;
+     nerHTML = ''id.inicsGr   metr             {
+    d) riricsG  if (met            ');
+  sGridmetricntById('met.getEledocumenid = csGrst metri       con         rics
+n metr ierrow // Sho                      
+        ;
+  gesa= mesContent .texterrorDiv           ';
+     ore = 'errclassNamDiv.rror     e          
+ );div't('lemen.createE = document errorDiv       const        ge) {
+ (messaErrorhow    s
+
+          }          n('');
+oi    `).j        /div>
+          <           v>
+       </di                    >
+ </span                       
+    0} negativeve || tiegaribution?.nnt_distcs?.sentimerant.metriau{rest          $                  
+    sitive, || 0} poositive tion?.pbudistrintiment_metrics?.seant.${restaur                          m">
+      -iteclass="stat<span                    >
+         </span                         
+   viewsws || 0} reotal_revie.tt.metrics?antaur     ${res                         
+  >tem"ss="stat-in cla        <spa          
+             </span>                        )}</span>
+ ed(1Fix|| 0).toge_rating trics?.averant.meura">★ ${(resta="rating <span class                              item">
+ tat-"slass=     <span c              
+         t-stats">stauran"relass=v c<di              
+          nt'}</div> Restaura|| 'Unknown.name estaurant{rnt-name">$raass="restau<div cl                        -item">
+estaurantv class="r     <di       
+        rant => `map(restaustaurants.HTML = re.innerontainer  listC             
+               op 10
+   // Show t 10);lice(0,urants.s.data.restats = thisurannst resta      co              }
+
+            urn;
+      ret            </div>';
+  availablet data tauran">No ress="errorlasv cTML = '<dinnerHtContainer.i      lis        
+      staurants) {s.data.rethi.data || ! (!this  if          ist');
+    estaurantLtById('renemElt.getumenainer = doc listCont     const         ist() {
+  eRestaurantL updat      }
+
+           
+      d(1) + '%';toFixeage || 0).centsitive_persummary?.poentiment_ (metrics.s                  ontent = 
+ tage').textCitivePercenntById('posgetElemedocument.          | 0;
+      nt |iews_couotal_revetrics.tontent = mws').textCtotalRevietById('.getElemenocument           d;
+     (1) 0).toFixedcross_all ||ting_average_rametrics.aContent = (.text')tingverageRaId('atElementByent.geocum   d       
+      nts || 0;estaural_rtotacs.metrintent = extCo').tstaurantsyId('totalRe.getElementBcument       do 
+                        ;
+cserall_metri.data.ovrics = thisnst met   co      
+
+       urn;retcs) l_metriata.overal| !this.dis.data |th  if (!          {
+    etrics()  updateM         
+       }
+        }
+    
+           );age.' the pfresh Please rea.shboard dat load dad torror('Failehis.showE          t        error);
+  ata:', ng doadiError le.error('consol                  
+  error) {catch (}                  
+              );
+     aurantList(s.updateRest      thi          ics();
+    trdateMe   this.up               }
+
+                   
+       return;              );
+      data.messages. + thioad data: 'Failed to lr('.showErrois th                  
+     a.error) {at (this.d       if      
+                       n();
+    sonse.jit respota = awahis.da       t         ts');
+    stauranapi/reit fetch('/e = awapons   const res             
+          try {      
+     {Data()ad  async lo         }
+
+     
+        000);ta(), 300adDa.lo => thisterval(()tIn       se
+         inutes every 5 mataRefresh d       //        Data();
+  .loadis    th           = null;
+  this.data      
+          or() {construct           
+ oard {s Dashb   clasent
+     nagem data mahboard/ Das
+        /<script>
+
+        </div>section>
+
+        </v>  </di     div>
+     nt data...</staura">Loading regs="loadin<div clas              ist">
+  rant-lestauss="rntList" clad="restaura   <div i>
+         etails</h3aurant DRest">"chart-title=<h3 class            ard">
+s-cglason class="cti       <seList -->
+  Restaurant  <!--     
+  /section>
+ <
+       iv>         </dnvas>
+   nvas"></ca-ca="chart classnChart"ompariso"c<canvas id=            3>
+     Reviews</h bytsRestauranle">Top hart-tits="ch3 clas         <>
+       iner"hart-conta="c <div class           -->
+ rison Chartpaurant Com-- Resta <!      iv>
+
+      </d         anvas>
+  /c-canvas"><chart" class="ngCharts id="rati      <canva          n</h3>
+utioing Distribtle">Rat"chart-ti3 class=        <h>
+        r"aine"chart-contlass=  <div c
+          art -->bution Chg Distri- Ratin    <!-    
+
+    /div>     <       ></canvas>
+anvas"ss="chart-crt" clantimentChad="seas i    <canv          
+  bution</h3> Distrintimentitle">Sehart-t"c
